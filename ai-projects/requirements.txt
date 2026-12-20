@@ -1,0 +1,4 @@
+opencv-python
+numpy
+openpyxl
+pyserial   # optional, only for the Arduino door (untested)
