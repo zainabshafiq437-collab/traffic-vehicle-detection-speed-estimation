@@ -15,3 +15,6 @@ Interests: Artificial Intelligence, Computer Vision, Data Science.
 | Project | Description |
 |---|---|
 | [Python mini projects](python-mini-projects) | Small beginner projects (games, calculator, converters). |
+
+
+| [PersonalAIDailyLogAgent](ai-projects/PersonalAIDailyLogAgent) | No-code AI agent (Make.com): I email myself "LOG: ..." and Gemini AI sorts it into a category and saves a row in Google Sheets. Learning project built with AI assistance; free plan, runs once a day. |
